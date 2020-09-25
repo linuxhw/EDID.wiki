@@ -1,1 +1,0 @@
-* [How to regenerate repository by latest edid-decode](https://github.com/linuxhw/EDID/wiki/How-to-regenerate-repository-by-latest-edid-decode)
